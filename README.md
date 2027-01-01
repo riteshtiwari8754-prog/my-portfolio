@@ -31,8 +31,8 @@ Contact section,
 Dark Mode button
 
 ## Technologies Used
-HTML
-CSS
+HTML,
+CSS,
 JavaScript
 
 ## Contact Me
