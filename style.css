@@ -1,0 +1,248 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #39e0fd;
+    color: #080000;
+    line-height: 1.9;
+}
+header {
+    background-color: #ebcf1b;
+    color: rgb(9, 0, 0);
+    padding: 15px 8%;
+    text-decoration: underline;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav h2 {
+    color: ss#010c0e;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 20px;
+}
+
+nav a {
+    color: rgb(20, 1, 1);
+    text-decoration: none;
+}
+
+nav a:hover {
+    color: #00bcd4;
+}
+#home {
+    min-height: 80vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+#home h1 {
+    font-size: 42px;
+    margin-bottom: 5px;
+    margin-bottom: 20px;
+}
+#home span {
+    color: #00bcd4;
+}
+#about {
+    padding: 60px 10%;
+    text-align: center;
+}
+
+#about h2 {
+    margin-bottom: 20px;
+}
+#skills {
+    padding: 50px 10%;
+    text-align: center;
+}
+
+.skills-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.skill {
+    background-color: #bbf029;
+    color: rgb(2, 7, 3);
+    box-shadow: 0 4px 14px #0f0914;
+    padding: 12px 25px;
+    border-radius: 8px;
+}
+
+#projects {
+    padding: 60px 10%;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+#projects h2{
+    text-align: center;
+    margin-bottom: 40px;
+    font-size: 32px;
+}
+
+.projects-container {
+    display: flex;
+    flex-direction: row;
+    text-align: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 30px;
+    width: 100%;
+}
+
+.project-card {
+    background-color: rgb(158, 119, 185);
+    padding: 30px;
+    width: 600px;
+    max-width: 100%;
+    min-height: 200px;
+    border-radius: 14px;
+    text-align: center;
+    box-shadow: 0 4px 14px #0f0914;
+    margin-bottom: 30px;
+}
+
+.project-card h3 {
+    margin-bottom: 24px;
+    text-align: center;
+}
+.project-card p{
+    font-size: 18px;
+    line-height: 1.7;
+}
+#education {
+    padding: 60px 20px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+#education h2 {
+    font-size: 32px;
+    margin-bottom: 25px;
+}
+
+#education h3 {
+    font-size: 23px;
+    margin-bottom: 12px;
+}
+
+#education p {
+    font-size: 18px;
+    margin-bottom: 12px;
+    line-height: 1.6;
+}
+#contact {
+    padding: 60px 10%;
+    text-align: center;
+}
+
+#contact a {
+    color: #00080b;
+    text-decoration: underline;
+}
+footer {
+    background-color: #222;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+@media (max-width: 768px) {
+    nav {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+    }
+
+    #home h1 {
+        font-size: 60spx;
+    }
+
+    .projects-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .project-card {
+        width: 100%;
+        max-width: 1050px;
+    }
+}
+body.dark-mode {
+    background-color: #0e0505 !important;
+    color: white !important;
+}
+
+body.dark-mode header {
+    background-color: #292929 !important;
+    color: rgb(253, 250, 250) !important;
+}
+
+body.dark-mode section {
+    background-color: #181818 !important;
+    color: white !important;
+}
+
+body.dark-mode h1,
+body.dark-mode h2,
+body.dark-mode h3,
+body.dark-mode p {
+    color: white !important;
+}
+
+body.dark-mode nav a {
+    color: white !important;
+}
+
+body.dark-mode .project-card,
+body.dark-mode .education-card {
+    background-color: #383838 !important;
+    color: white !important;
+}
+
+body.dark-mode .skill {
+    background-color: #383838 !important;
+    color: white !important;
+}
+
+body.dark-mode #contact a {
+    color: #80dfff !important;
+}
+
+body.dark-mode footer {
+    background-color: #000 !important;
+    color: white !important;
+}
