@@ -21,6 +21,20 @@ Bachelor of Computer Applications (BCA)
 Sambhram Academy of Management Studies
 Expected Graduation: June 2027
 
+## Features of My Portfolio
+Home section,
+About Me section,
+Technical Skills section,
+Projects section,
+Education section,
+Contact section,
+Dark Mode button
+
+## Technologies Used
+HTML
+CSS
+JavaScript
+
 ## Contact Me
 Feel free to contact me.
 Email: riteshtiwari8754@gmail.com
@@ -28,3 +42,6 @@ Email: riteshtiwari8754@gmail.com
 ## Live Portfolio
 Visit my website:
 https://riteshtiwari8754-prog.github.io/my-portfolio/
+
+## GitHub Repository
+https://github.com/riteshtiwari8754-prog/my-portfolio
